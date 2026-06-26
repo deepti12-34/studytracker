@@ -1,0 +1,12 @@
+# Ignore local Portable Git installation
+PortableGit/
+git-portable/
+
+# System / OS files
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE files
+.vscode/
+.idea/
+*.log
