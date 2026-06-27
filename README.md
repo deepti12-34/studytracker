@@ -1,6 +1,6 @@
-# StudyMentor - Your Ultimate AI-Powered Study Companion
+# StudyTracker - Your Ultimate AI-Powered Study Companion
 
-Welcome to **StudyMentor**, a premium, high-fidelity single-page web application designed to optimize your study habits, manage tasks, track focus sessions, and reinforce learning through flashcards and quizzes.
+Welcome to **StudyTracker**, a premium, high-fidelity single-page web application designed to optimize your study habits, manage tasks, track focus sessions, and reinforce learning through flashcards and quizzes.
 
 This application is built with zero external framework dependencies using **Vanilla HTML5, CSS3, and ES6 JavaScript Modules**, ensuring lightning-fast load times and seamless offline capabilities.
 
@@ -135,11 +135,11 @@ If you want to push this code to a remote repository on GitHub:
    ```bash
    git init
    git add .
-   git commit -m "Initial commit: StudyMentor application"
+   git commit -m "Initial commit: StudyTracker application"
    ```
 2. Configure remote link:
    ```bash
-   git remote add origin https://github.com/your-username/studymentor.git
+   git remote add origin https://github.com/your-username/studytracker.git
    git branch -M main
    ```
 3. Push to your account:
